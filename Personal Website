@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal Website — YOUR NAME</title>
+  <meta name="description" content="Portfolio and projects." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0;background:linear-gradient(180deg,#061021 0%,#071428 100%);color:#e6eef6;line-height:1.5}
+    .wrap{max-width:960px;margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;gap:18px}
+    .avatar{width:84px;height:84px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;color:#001}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin:6px 0 18px}
+    nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    a.btn{background:var(--glass);padding:8px 12px;border-radius:10px;text-decoration:none;color:inherit;border:1px solid rgba(255,255,255,0.03);font-size:14px}
+    main{display:grid;grid-template-columns:1fr;gap:18px;margin-top:22px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .proj{padding:12px;border-radius:10px;background:rgba(0,0,0,0.25)}
+    footer{margin-top:22px;color:var(--muted);font-size:13px}
+    .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:999px;font-size:13px}
+    @media(min-width:720px){main{grid-template-columns:2fr 1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">YN</div>
+      <div>
+        <h1>Your Name</h1>
+        <p class="lead">Software developer • Open-source enthusiast • Student / Designer — I build small tools, websites & experiments.</p>
+        <nav>
+          <a class="btn" href="#projects">Projects</a>
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#contact">Contact</a>
+          <a class="btn" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card">
+          <h2 id="projects">Featured Projects</h2>
+          <p class="lead">A few projects you can explore on GitHub.</p>
+          <div class="projects">
+            <article class="proj">
+              <h3>Project One</h3>
+              <p class="muted">Short description — what it does and tech used.</p>
+              <p><a class="btn" href="https://github.com/YOUR_GITHUB_USERNAME/project-one" target="_blank">View on GitHub</a></p>
+            </article>
+
+            <article class="proj">
+              <h3>Project Two</h3>
+              <p class="muted">Short description — small web app or script.</p>
+              <p><a class="btn" href="https://github.com/YOUR_GITHUB_USERNAME/project-two" target="_blank">View on GitHub</a></p>
+            </article>
+
+            <article class="proj">
+              <h3>Playground</h3>
+              <p class="muted">Demos, experiments, and teaching examples.</p>
+              <p><a class="btn" href="https://github.com/YOUR_GITHUB_USERNAME/playground" target="_blank">View on GitHub</a></p>
+            </article>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h2 id="about">About</h2>
+          <p>Write 2–4 short sentences about yourself — what you build, your interests, and what you’re learning.</p>
+          <div class="tags" style="margin-top:10px">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Python</span>
+          </div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3 id="contact">Contact</h3>
+          <p class="muted">Email: <a href="mailto:you@example.com">you@example.com</a></p>
+          <p class="muted">GitHub: <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">@YOUR_GITHUB_USERNAME</a></p>
+          <p style="margin-top:12px"><a class="btn" href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories" target="_blank">All repositories</a></p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4>Quick setup</h4>
+          <ol class="muted">
+            <li>Create a repo named <code>YOUR_GITHUB_USERNAME.github.io</code></li>
+            <li>Push this <code>index.html</code> to the repo's main branch</li>
+            <li>Visit <code>https://YOUR_GITHUB_USERNAME.github.io</code></li>
+          </ol>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>Made with ❤️ — replace text & links. Generated template.</div>
+    </footer>
+  </div>
+</body>
+</html>
